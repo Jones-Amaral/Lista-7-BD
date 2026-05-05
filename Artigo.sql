@@ -1,0 +1,22 @@
+USE conferencia;
+INSERT INTO artigo VALUES
+(97, 'Um Modelo de Transacoes Cooperativas', 97),
+(98, 'Versoes em Bancos de Dados para SIGs', 97),
+(99, 'Simple Reconciliation of Transactions in Historical Objectbases', 97),
+(100, 'SES Sistema de extracao Semantica de Informacao', 98),
+(101, 'Uma Interface Baseada em Campos Estelares para Bases de Dados Textuais', 98),
+(102, 'A Query Language for Retrieving Information in Electronic Mail Environments', 98),
+(103, 'Ordenacao de Repostas Aproximadas Baseada no Modelo AutoClass II', 99),
+(104, 'Querying an Object-Orient Database using CPL', 99),
+(105, 'Realizacao Eficiente de Juncoes Espaciais Utilizando Hash-Join', 99),
+(106, 'Projeto/Reprojeto de Bancos de Dados Relacionais: A Ferramenta DB/Tools', 100),
+(107, 'Applying Delegation to OO Logical Design', 100),
+(108, 'Towards a Formal Object-Oriented Data Modelling: The KBZ + Approach', 100),
+(109, 'Uma Ferramenta de Apoio a Formulacao de Consultas a Bases de Dados Medicas', 101),
+(110, 'Um Modelo para Recuperacao de Informacao Especializada em Bases de Dados', 101),
+(111, 'Paralelismo em SGBDOO com Memoria Distribuida', 102),
+(112, 'GOA++: Tecnologia, Implementacao e Extensoes aos Servicos de Gerencia de Objetos', 102),
+(113, 'Rule Support in an Object-Oriented Data Manager', 102),
+(114, 'Especificacao de Mediadores para Acesso a Multiplas Bases de Dados', 103),
+(115, 'Acesso Integrado a Bancos de Dados Distribuidos Heterogeneos usando CORBA', 103),
+(116, 'Interoperabilidade em um Sistema de Bancos de Dados Distribuidos Heterogeneos', 103);
